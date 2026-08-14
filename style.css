@@ -1,0 +1,64 @@
+.animation-container{
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-around;
+   
+}
+.box{
+    width: 150px;
+    height: 150px;
+    background-color: red;
+    margin-top: 10px;
+    animation-name: move-box;
+    animation-duration: 3s;
+    animation-delay: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    animation-direction: alternate;
+    border-radius: 50%;
+    border-width: 30px;
+    border-style: dashed;
+    border-top-color: blue;
+    border-left-color: green;
+    border-right-color: yellow;
+    border-bottom-color: orange;
+
+}
+
+@keyframes move-box {
+    from{
+       transform: rotate(0deg)
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+.road-container{
+    width: 100%;
+   
+
+    
+}
+#road{
+    width: 100%;
+}
+#boy{
+   
+
+    animation-name: boy-bike;
+    animation-duration: 3s;
+    animation-delay: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+
+@keyframes boy-bike {
+     from{
+       transform: translateX(0px)
+    }
+    to{
+        transform: translateX(800px);
+    }
+}
+
