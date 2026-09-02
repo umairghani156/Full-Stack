@@ -1,4 +1,9 @@
-.animation-container{
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* .animation-container{
     margin-top: 30px;
     display: flex;
     justify-content: space-around;
@@ -116,6 +121,81 @@
     border-radius: 50%;
     background: radial-gradient(red, blue, yellow, green, black, purple, pink, orange, cyan, skyblue);
 
+}
+.box-container{
+    border: 1px solid red;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10px;
+    height: 400px;
+
+
+}
+.box-size{
+    height: 100px;
+    width: 200px;
+    border: 1px solid green;
+}
+
+.box-one{
+    flex-grow: 1;
+}
+.box-two{
+    flex-grow: 1;
+} */
+
+
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 1px 2px gray;
+    padding: 5px;
+}
+.lists-container{
+    display: flex;
+    gap: 20px;
+    font-size: 24px;
+    list-style-type: none;
+
+}
+
+#logo{
+    width: 80px;
+}
+#hamburgerBtn{
+    display: none;
+}
+
+
+@media (max-width: 680px) {
+    .container{
+        position: relative;
+    }
+    .lists-container{
+        position: absolute;
+        display: block;
+        left: 0;
+        top: 100px;
+        background-color: gray;
+        width: 100%;
+    }
+    .lists-container li{
+        padding: 10px 0px;
+        text-align: center;
+    }
+    .lists-container li:hover{
+        background-color: white;
+    }
+    #signInBtn{
+        display: none;
+    }
+    #hamburgerBtn{
+    display: inline;
+}
+    
 }
 
 
